@@ -1,0 +1,11 @@
+<resources>
+    <string name="access">Shows your local cart on supported Amazon Now screens. Reads visible products and the cart count when requested. Searches when requested and adds approved items only after Add all. You control checkout.</string>
+    <style name="CartTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#006754</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
+
